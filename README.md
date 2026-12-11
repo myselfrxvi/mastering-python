@@ -67,11 +67,12 @@ Every lesson is an **interactive, runnable lab script** (`python <file>.py`) con
 
 Every algorithm is written with **zero boilerplate, clean invariants, and optimal Big-O bounds**:
 
-- 📖 **[40-Pattern Master Sheet](file:///c:/Users/ravin/OneDrive/Desktop/python/leetcode/DSA_40_PATTERN_MASTER_SHEET.md)**: Prioritized directory connecting each algorithm to industry patterns.
-- ⏱️ **[Big-O Complexity Roadmap](file:///c:/Users/ravin/OneDrive/Desktop/python/leetcode/BIG_O_COMPLEXITY_ROADMAP.md)**: Master guide to analyzing time and space constraints.
-- 🎯 **[Contest Playbook](file:///c:/Users/ravin/OneDrive/Desktop/python/leetcode/CONTEST_PLAYBOOK.md)**: Rapid pattern identification and constraint decoder.
+- 🧭 **[DSA Learning Hub](dsa/README.md)**: Step-by-step beginner lessons, practice drills, and DSA roadmaps.
+- 📖 **[40-Pattern Master Sheet](dsa/docs/DSA_40_PATTERN_MASTER_SHEET.md)**: Prioritized directory connecting each algorithm to industry patterns.
+- ⏱️ **[Big-O Complexity Roadmap](leetcode/BIG_O_COMPLEXITY_ROADMAP.md)**: Master guide to analyzing time and space constraints.
+- 🎯 **[Contest Playbook](leetcode/CONTEST_PLAYBOOK.md)**: Rapid pattern identification and constraint decoder.
 - 🏆 **[Contests Arena](leetcode/contests/README.md)**: Dedicated archive of timed Weekly and Biweekly contest challenges (**Biweekly 192 All Kill: Global Rank 123 / 31,902**).
-- 🥋 **[DSA Practice Arena](dsa_practice/README.md)**: Zero-to-Hero structured pattern drills, memory mechanics, and self-testing labs.
+- 🥋 **[DSA Practice Arena](dsa/practice/README.md)**: Zero-to-Hero structured pattern drills, memory mechanics, and self-testing labs.
 - ⚔️ **[Codeforces Arena](codeforces/README.md)**: Competitive programming rounds, Div 2/3 speed battles, and zero-boilerplate templates.
 
 ### Top-Tier Solutions Index (Selected Highlights):
