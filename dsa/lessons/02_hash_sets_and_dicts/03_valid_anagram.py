@@ -1,7 +1,13 @@
 def is_anagram(s: str, t: str) -> bool:
-    """Return True if t is an anagram of s (same characters and counts), else False."""
-    raise NotImplementedError("Replace this line with your solution")
-
+    count = {}
+    for ch in s:
+        count[ch] = count.get(ch, 0) + 1
+    
+    for ch in t:
+        if ch not in count or count[ch] == 0:
+            return False
+        count[ch] -= 1
+    return True
 
 if __name__ == "__main__":
     assert is_anagram("anagram", "nagaram") is True
